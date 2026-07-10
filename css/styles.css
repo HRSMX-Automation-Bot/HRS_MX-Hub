@@ -1,0 +1,597 @@
+/* =====================================
+   VARIABLES
+===================================== */
+
+:root {
+    --bosch-blue: #007bc0;
+    --bosch-dark-blue: #005691;
+    --bosch-light-blue: #d9f0ff;
+
+    --background: #ebf1ff;
+    --surface: #ffffff;
+    --surface-soft: #f6f8fc;
+
+    --text-primary: #1f2937;
+    --text-secondary: #5f6b7a;
+    --border-color: #d8dee8;
+
+    --success: #18837e;
+
+    --shadow-small: 0 4px 12px rgba(31, 41, 55, 0.08);
+    --shadow-medium: 0 12px 30px rgba(31, 41, 55, 0.14);
+
+    --border-radius-small: 10px;
+    --border-radius-medium: 18px;
+    --border-radius-large: 28px;
+
+    --header-height: 72px;
+}
+
+
+/* =====================================
+   RESET
+===================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    background: var(--background);
+
+    font-family:
+        "Century Gothic",
+        CenturyGothic,
+        AppleGothic,
+        Arial,
+        sans-serif;
+
+    color: var(--text-primary);
+}
+
+button,
+a {
+    font-family: inherit;
+}
+
+
+/* =====================================
+   HEADER
+===================================== */
+
+.header-principal {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: var(--header-height);
+
+    background: var(--surface);
+
+    border-bottom: 1px solid var(--border-color);
+
+    z-index: 1000;
+}
+
+.header-img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* =====================================
+   CONTENIDO PRINCIPAL
+===================================== */
+
+.contenido-principal {
+    width: 100%;
+    max-width: 1400px;
+
+    margin: 0 auto;
+
+    padding:
+        calc(var(--header-height) + 48px)
+        32px
+        64px;
+}
+
+
+/* =====================================
+   HERO
+===================================== */
+
+.hero-section {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+
+    gap: 48px;
+    align-items: center;
+
+    min-height: 550px;
+
+    padding: 56px;
+
+    background: var(--surface);
+
+    border-radius: var(--border-radius-large);
+
+    box-shadow: var(--shadow-medium);
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+
+    align-items: flex-start;
+}
+
+.etiqueta,
+.section-label {
+    display: inline-flex;
+
+    margin-bottom: 16px;
+
+    padding: 8px 14px;
+
+    background: var(--bosch-light-blue);
+    color: var(--bosch-dark-blue);
+
+    border-radius: 999px;
+
+    font-size: 0.82rem;
+    font-weight: bold;
+
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.hero-content h1 {
+    margin: 0 0 20px;
+
+    font-size: clamp(2.4rem, 5vw, 4.8rem);
+    line-height: 1.05;
+
+    color: var(--text-primary);
+}
+
+.hero-description {
+    max-width: 680px;
+
+    margin: 0;
+
+    color: var(--text-secondary);
+
+    font-size: 1.15rem;
+    line-height: 1.7;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 14px;
+
+    margin-top: 34px;
+}
+
+.hero-image-container {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    min-height: 400px;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 520px;
+
+    border-radius: var(--border-radius-medium);
+
+    box-shadow: var(--shadow-medium);
+
+    object-fit: cover;
+}
+
+
+/* =====================================
+   BOTONES
+===================================== */
+
+.btn-primary,
+.btn-secondary {
+    min-width: 180px;
+
+    display: inline-flex;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 14px 24px;
+
+    border-radius: var(--border-radius-small);
+
+    font-size: 0.98rem;
+    font-weight: bold;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background-color 0.2s ease;
+}
+
+.btn-primary {
+    border: 1px solid var(--bosch-blue);
+
+    background: var(--bosch-blue);
+    color: #ffffff;
+
+    box-shadow: var(--shadow-small);
+}
+
+.btn-primary:hover {
+    background: var(--bosch-dark-blue);
+
+    transform: translateY(-2px);
+
+    box-shadow: var(--shadow-medium);
+}
+
+.btn-secondary {
+    border: 1px solid var(--bosch-blue);
+
+    background: transparent;
+    color: var(--bosch-blue);
+}
+
+.btn-secondary:hover {
+    background: var(--bosch-light-blue);
+
+    transform: translateY(-2px);
+}
+
+
+/* =====================================
+   BENEFICIOS
+===================================== */
+
+.beneficios-section {
+    padding: 90px 0 30px;
+}
+
+.section-heading {
+    max-width: 760px;
+
+    margin: 0 auto 42px;
+
+    text-align: center;
+}
+
+.section-heading h2 {
+    margin: 0 0 14px;
+
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.section-heading p {
+    margin: 0;
+
+    color: var(--text-secondary);
+
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 24px;
+}
+
+.beneficio-card {
+    display: flex;
+    flex-direction: column;
+
+    min-height: 260px;
+
+    padding: 30px;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-medium);
+
+    box-shadow: var(--shadow-small);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.beneficio-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: var(--shadow-medium);
+}
+
+.beneficio-icon {
+    width: 52px;
+    height: 52px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    margin-bottom: 22px;
+
+    background: var(--bosch-light-blue);
+    color: var(--bosch-dark-blue);
+
+    border-radius: 14px;
+
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.beneficio-card h3 {
+    margin: 0 0 12px;
+
+    font-size: 1.25rem;
+}
+
+.beneficio-card p {
+    flex: 1;
+
+    margin: 0 0 24px;
+
+    color: var(--text-secondary);
+
+    line-height: 1.65;
+}
+
+.beneficio-link {
+    align-self: flex-start;
+
+    color: var(--bosch-blue);
+
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.beneficio-link:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================================
+   AVISO
+===================================== */
+
+.aviso-section {
+    padding: 60px 0 30px;
+}
+
+.aviso-card {
+    display: flex;
+
+    gap: 22px;
+    align-items: center;
+
+    padding: 30px;
+
+    background: var(--surface);
+
+    border-left: 6px solid var(--success);
+    border-radius: var(--border-radius-medium);
+
+    box-shadow: var(--shadow-small);
+}
+
+.aviso-icon {
+    min-width: 48px;
+    height: 48px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    background: var(--success);
+    color: #ffffff;
+
+    border-radius: 50%;
+
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.aviso-card h2 {
+    margin: 0 0 8px;
+
+    font-size: 1.3rem;
+}
+
+.aviso-card p {
+    margin: 0;
+
+    color: var(--text-secondary);
+
+    line-height: 1.6;
+}
+
+
+/* =====================================
+   TOAST
+===================================== */
+
+.toast {
+    position: fixed;
+
+    right: 24px;
+    bottom: 24px;
+
+    padding: 14px 20px;
+
+    background: var(--text-primary);
+    color: #ffffff;
+
+    border-radius: var(--border-radius-small);
+
+    box-shadow: var(--shadow-medium);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(20px);
+
+    transition:
+        opacity 0.25s ease,
+        transform 0.25s ease,
+        visibility 0.25s ease;
+
+    z-index: 2000;
+}
+
+.toast.show {
+    opacity: 1;
+    visibility: visible;
+
+    transform: translateY(0);
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.footer-principal {
+    padding: 32px 20px;
+
+    background: #ffffff;
+
+    border-top: 1px solid var(--border-color);
+
+    color: var(--text-secondary);
+
+    text-align: center;
+
+    font-size: 0.86rem;
+}
+
+.footer-principal p {
+    margin: 6px 0;
+}
+
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .hero-section {
+        grid-template-columns: 1fr;
+
+        padding: 42px;
+    }
+
+    .hero-content {
+        align-items: center;
+
+        text-align: center;
+    }
+
+    .hero-image-container {
+        min-height: auto;
+    }
+
+    .cards-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+
+    :root {
+        --header-height: 52px;
+    }
+
+    .contenido-principal {
+        padding:
+            calc(var(--header-height) + 22px)
+            16px
+            40px;
+    }
+
+    .hero-section {
+        gap: 30px;
+
+        min-height: auto;
+
+        padding: 30px 22px;
+
+        border-radius: 18px;
+    }
+
+    .hero-content h1 {
+        font-size: 2.35rem;
+    }
+
+    .hero-description {
+        font-size: 1rem;
+    }
+
+    .hero-actions {
+        width: 100%;
+
+        flex-direction: column;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        width: 100%;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .beneficios-section {
+        padding-top: 60px;
+    }
+
+    .aviso-card {
+        align-items: flex-start;
+
+        padding: 24px;
+    }
+
+    .toast {
+        right: 16px;
+        bottom: 16px;
+        left: 16px;
+
+        text-align: center;
+    }
+}

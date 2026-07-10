@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Información de beneficios para asociados."
+    >
+
+    <title>Beneficios para asociados</title>
+
+    <!-- Tailwind CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- JavaScript -->
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Encabezado -->
+    <header class="header-principal">
+        <img
+            src="images/brandbosch.svg"
+            alt="Bosch"
+            class="header-img"
+        >
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="contenido-principal">
+
+        <section class="hero-section">
+
+            <div class="hero-content">
+
+                <span class="etiqueta">
+                    Información para asociados
+                </span>
+
+                <h1 id="tituloPrincipal">
+                    Conoce tus beneficios
+                </h1>
+
+                <p id="descripcionPrincipal" class="hero-description">
+                    Consulta la información disponible sobre los beneficios
+                    que tienes como asociado.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a
+                        href="documents/beneficios.pdf"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn-primary"
+                    >
+                        Ver beneficios
+                    </a>
+
+                    <button
+                        id="btnCompartir"
+                        type="button"
+                        class="btn-secondary"
+                    >
+                        Compartir página
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="hero-image-container">
+                <img
+                    src="images/flyer-beneficios.jpg"
+                    alt="Flyer de beneficios"
+                    class="hero-image"
+                >
+            </div>
+
+        </section>
+
+        <!-- Tarjetas informativas -->
+        <section class="beneficios-section">
+
+            <div class="section-heading">
+                <span class="section-label">
+                    Información importante
+                </span>
+
+                <h2>
+                    Beneficios disponibles
+                </h2>
+
+                <p>
+                    Selecciona una categoría para conocer más información.
+                </p>
+            </div>
+
+            <div id="contenedorBeneficios" class="cards-grid">
+
+                <!-- Las tarjetas se crean desde app.js -->
+
+            </div>
+
+        </section>
+
+        <!-- Aviso -->
+        <section class="aviso-section">
+
+            <div class="aviso-card">
+
+                <div class="aviso-icon">
+                    i
+                </div>
+
+                <div>
+                    <h2>
+                        ¿Tienes alguna duda?
+                    </h2>
+
+                    <p>
+                        Comunícate con tu área local de Recursos Humanos
+                        para recibir orientación.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Mensaje flotante -->
+    <div
+        id="toast"
+        class="toast"
+        role="status"
+        aria-live="polite"
+    >
+        Enlace copiado
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-principal">
+
+        <p>
+            © <span id="anioActual"></span> Información para asociados
+        </p>
+
+        <p>
+            Consulta siempre los comunicados oficiales de Recursos Humanos.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
